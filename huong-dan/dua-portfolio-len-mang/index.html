@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đưa portfolio lên mạng: miễn phí với Netlify hoặc tên miền riêng | Hồ sơ gọn</title>
+  <meta name="description" content="Hướng dẫn từng bước đưa trang portfolio lên mạng: miễn phí với Netlify, hoặc dùng tên miền riêng kiểu tenban.com với hosting. Kèm cách xử lý các lỗi thường gặp.">
+  <link rel="canonical" href="%VITE_SITE_URL%/huong-dan/dua-portfolio-len-mang/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="x-og-image" content="/og/dua-portfolio-len-mang.jpg">
+  <meta name="x-og-type" content="article">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Đưa portfolio lên mạng: miễn phí với Netlify hoặc tên miền riêng",
+        "description": "Hướng dẫn từng bước đưa trang portfolio lên mạng, kèm cách xử lý lỗi thường gặp.",
+        "image": "%VITE_SITE_URL%/og/dua-portfolio-len-mang.jpg",
+        "inLanguage": "vi",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "author": { "@type": "Organization", "name": "Hồ sơ gọn", "url": "%VITE_SITE_URL%/" },
+        "publisher": { "@type": "Organization", "name": "Hồ sơ gọn", "logo": { "@type": "ImageObject", "url": "%VITE_SITE_URL%/icon-512.png" } },
+        "mainEntityOfPage": "%VITE_SITE_URL%/huong-dan/dua-portfolio-len-mang/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "%VITE_SITE_URL%/" },
+          { "@type": "ListItem", "position": 2, "name": "Hướng dẫn", "item": "%VITE_SITE_URL%/huong-dan/" },
+          { "@type": "ListItem", "position": 3, "name": "Đưa portfolio lên mạng" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- @include header -->
+  <main id="noi-dung">
+  <article class="container narrow article">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / <a href="/huong-dan/">Hướng dẫn</a> / Đưa portfolio lên mạng</nav>
+    <h1>Đưa portfolio lên mạng: miễn phí hoặc tên miền riêng</h1>
+    <p class="intro">
+      Bạn đã có file ZIP từ trang tạo portfolio. Bài này hướng dẫn biến nó thành một đường link để gửi cho người khác.
+      Không cần biết lập trình, chỉ cần làm theo thứ tự.
+    </p>
+    <div class="meta"><span>Cập nhật 03/12/2026</span><span>12 phút đọc</span></div>
+
+    <p class="disclose">
+      Bài viết có link giới thiệu tới nhà cung cấp tên miền và hosting. Nếu bạn mua qua link đó,
+      chúng tôi nhận một khoản hoa hồng nhỏ. Giá bạn trả không thay đổi, và bạn hoàn toàn có thể chọn nhà cung cấp khác.
+    </p>
+    <div data-toc></div>
+
+    <h2>Chọn cách phù hợp</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>Cách 1: Netlify miễn phí</th><th>Cách 2: Tên miền + hosting</th><th>Cách 3: Tên miền + Netlify</th></tr></thead>
+        <tbody>
+          <tr><td>Địa chỉ</td><td><code>ten.netlify.app</code></td><td><code>tenban.com</code></td><td><code>tenban.com</code></td></tr>
+          <tr><td>Chi phí</td><td>0đ</td><td>Tên miền + hosting mỗi năm</td><td>Chỉ tiền tên miền</td></tr>
+          <tr><td>Độ khó</td><td>Rất dễ</td><td>Dễ</td><td>Trung bình</td></tr>
+          <tr><td>Thời gian</td><td>2 phút</td><td>20–30 phút</td><td>30–60 phút</td></tr>
+          <tr><td>Hợp với</td><td>Dùng thử, gửi gấp</td><td>Người muốn đơn giản, có hỗ trợ tiếng Việt</td><td>Người quen thao tác kỹ thuật</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Chuẩn bị file</h2>
+    <p>Giải nén file ZIP. Bên trong có:</p>
+    <ul>
+      <li><code>index.html</code>: trang portfolio.</li>
+      <li><code>anh-dai-dien.jpg</code>: ảnh của bạn, nếu có.</li>
+      <li><code>ho-so.json</code>: bản nháp để sửa sau này. Không cần đưa lên mạng, nhưng hãy giữ lại.</li>
+      <li><code>DOC-TRUOC.txt</code>: hướng dẫn ngắn.</li>
+    </ul>
+    <p>Mở thử <code>index.html</code> bằng trình duyệt để chắc chắn mọi thứ hiển thị đúng.</p>
+
+    <h2>Cách 1: Netlify miễn phí trong 2 phút</h2>
+    <ol class="step-list">
+      <li><strong>Mở Netlify Drop</strong>Vào <a href="https://app.netlify.com/drop" target="_blank" rel="noopener">app.netlify.com/drop</a> trên máy tính.</li>
+      <li><strong>Kéo thả thư mục</strong>Kéo cả thư mục đã giải nén vào khung trên trang. Đợi vài giây là có link dạng <code>ten-ngau-nhien.netlify.app</code>.</li>
+      <li><strong>Tạo tài khoản để giữ trang</strong>Trang tạo kiểu này sẽ bị xoá sau một thời gian nếu bạn không nhận về tài khoản. Bấm nút đăng ký trên trang (có thể dùng tài khoản Google).</li>
+      <li><strong>Đổi tên cho dễ nhớ</strong>Vào <em>Site configuration → Change site name</em>, đặt tên như <code>tranthuha</code> để có <code>tranthuha.netlify.app</code>.</li>
+    </ol>
+    <div class="tip">
+      <strong>Cập nhật portfolio</strong>
+      <p>Vào mục <em>Deploys</em> của site, kéo thả thư mục mới vào khung "Drag and drop" ở cuối trang. Link giữ nguyên.</p>
+    </div>
+
+    <h2>Cách 2: Tên miền riêng và hosting</h2>
+    <p>Đây là cách phổ biến nhất nếu bạn muốn địa chỉ mang tên mình mà không phải tìm hiểu kỹ thuật.</p>
+
+    <h3>Bước 1: Chọn tên miền</h3>
+    <ul>
+      <li>Dùng họ tên không dấu, viết liền: <code>tranthuha.com</code>.</li>
+      <li>Nếu đã có người dùng, thêm nghề: <code>thuhadesign.com</code>, hoặc thử đuôi khác như <code>.vn</code>, <code>.me</code>, <code>.dev</code>.</li>
+      <li>Tránh số và dấu gạch ngang. Khi đọc qua điện thoại, người nghe rất dễ gõ nhầm.</li>
+    </ul>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Đuôi</th><th>Phù hợp khi</th></tr></thead>
+        <tbody>
+          <tr><td>.com</td><td>Quen thuộc nhất, dùng được cho mọi nghề.</td></tr>
+          <tr><td>.vn / .com.vn</td><td>Làm việc chủ yếu với khách trong nước. Đăng ký cần thông tin cá nhân theo quy định.</td></tr>
+          <tr><td>.me</td><td>Trang cá nhân, nghe thân thiện.</td></tr>
+          <tr><td>.dev</td><td>Lập trình viên. Đuôi này bắt buộc HTTPS, hosting cần có SSL.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Bước 2: Mua tên miền và hosting</h3>
+    <p>Portfolio là trang tĩnh, rất nhẹ, nên gói hosting nhỏ nhất là đủ. Khi chọn gói, kiểm tra:</p>
+    <ul class="checklist">
+      <li>Có chứng chỉ SSL miễn phí, để địa chỉ chạy được bằng <code>https://</code>.</li>
+      <li>Có trình quản lý file trên web (cPanel, DirectAdmin hoặc tương tự).</li>
+      <li>Giá gia hạn năm sau, không chỉ giá khuyến mãi năm đầu.</li>
+      <li>Có hỗ trợ khi bạn gặp khó trong lúc cài đặt.</li>
+    </ul>
+    <p>
+      Nếu muốn mua cả tên miền và hosting ở một chỗ cho dễ quản lý, bạn có thể xem
+      <a href="https://khachhang.hostvn.net/aff/5350" target="_blank" rel="sponsored noopener">các gói tại HostVN</a>
+      (link giới thiệu). Họ hỗ trợ tiếng Việt, tiện khi bạn cần hỏi trong lúc cài đặt.
+    </p>
+    <p>Sau khi thanh toán, bạn nhận email chứa địa chỉ đăng nhập trình quản lý hosting, tên đăng nhập và mật khẩu. Lưu email này lại.</p>
+
+    <h3>Bước 3: Tải file lên</h3>
+    <ol class="step-list">
+      <li><strong>Đăng nhập trình quản lý hosting</strong>Dùng thông tin trong email.</li>
+      <li><strong>Mở File Manager</strong>Còn gọi là Quản lý tệp.</li>
+      <li><strong>Vào thư mục public_html</strong>Nếu có sẵn file mặc định như <code>index.html</code> hay <code>default.html</code>, hãy xoá đi.</li>
+      <li><strong>Tải file lên</strong>Bấm Upload, chọn <code>index.html</code> và <code>anh-dai-dien.jpg</code>. Hai file phải nằm trực tiếp trong <code>public_html</code>, không nằm trong thư mục con.</li>
+    </ol>
+    <div class="tip">
+      <strong>Nhanh hơn với file ZIP</strong>
+      <p>Nhiều trình quản lý cho phép tải lên nguyên file ZIP rồi bấm "Extract" để giải nén ngay trên hosting. Sau đó kiểm tra lại các file có nằm đúng trong <code>public_html</code> không.</p>
+    </div>
+
+    <h3>Bước 4: Bật HTTPS và kiểm tra</h3>
+    <p>
+      Tìm mục <strong>SSL</strong> hoặc <strong>Let's Encrypt</strong> trong trình quản lý hosting và bật cho tên miền.
+      Sau đó mở tên miền trên trình duyệt. Tên miền mới có thể cần từ vài phút đến vài giờ để hoạt động ở mọi nơi.
+    </p>
+
+    <h2>Cách 3: Chỉ mua tên miền, host miễn phí trên Netlify</h2>
+    <p>Cách này tiết kiệm tiền hosting, nhưng cần chỉnh cài đặt tên miền (DNS). Phù hợp nếu bạn không ngại thao tác kỹ thuật.</p>
+    <ol class="step-list">
+      <li><strong>Đưa portfolio lên Netlify</strong>Làm theo Cách 1 ở trên.</li>
+      <li><strong>Mua tên miền</strong>Ở bất kỳ nhà cung cấp nào, ví dụ <a href="https://khachhang.hostvn.net/aff/5350" target="_blank" rel="sponsored noopener">HostVN</a> (link giới thiệu). Không cần mua hosting.</li>
+      <li><strong>Thêm tên miền vào Netlify</strong>Trong site của bạn, vào <em>Domain management → Add a domain</em>, nhập tên miền vừa mua.</li>
+      <li><strong>Trỏ tên miền về Netlify</strong>Netlify sẽ hiện các bản ghi DNS cần thêm (hoặc nameserver cần đổi). Vào trang quản lý tên miền ở nhà cung cấp, thêm đúng các giá trị đó.</li>
+      <li><strong>Đợi và bật HTTPS</strong>Sau khi tên miền nhận (thường dưới 1 giờ, có khi tới 24 giờ), Netlify tự cấp chứng chỉ HTTPS.</li>
+    </ol>
+
+    <h2>Kiểm tra sau khi đưa lên</h2>
+    <ul class="checklist">
+      <li>Trang mở được trên điện thoại, chữ không bị tràn.</li>
+      <li>Các link liên hệ và link dự án bấm được.</li>
+      <li>Ảnh đại diện hiện đúng.</li>
+      <li>Địa chỉ có biểu tượng ổ khoá (HTTPS).</li>
+      <li>Thêm link vào CV, LinkedIn, chữ ký email.</li>
+    </ul>
+
+    <h2>Xử lý lỗi thường gặp</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Hiện tượng</th><th>Nguyên nhân thường gặp</th><th>Cách sửa</th></tr></thead>
+        <tbody>
+          <tr><td>Vẫn thấy trang mặc định của hosting</td><td>File mặc định chưa xoá, hoặc trình duyệt lưu bản cũ</td><td>Xoá file mặc định trong <code>public_html</code>, nhấn Ctrl + F5</td></tr>
+          <tr><td>Lỗi 403 hoặc 404</td><td>File nằm trong thư mục con</td><td>Chuyển <code>index.html</code> ra thẳng <code>public_html</code></td></tr>
+          <tr><td>Không hiện ảnh đại diện</td><td>Thiếu file ảnh hoặc sai tên</td><td>Tải lên <code>anh-dai-dien.jpg</code> cùng chỗ với <code>index.html</code></td></tr>
+          <tr><td>Trình duyệt báo "Không an toàn"</td><td>Chưa bật SSL</td><td>Bật SSL / Let's Encrypt trong trình quản lý hosting</td></tr>
+          <tr><td>Tên miền chưa vào được</td><td>Tên miền mới cần thời gian để cập nhật</td><td>Đợi vài giờ, thử bằng mạng 4G hoặc máy khác</td></tr>
+          <tr><td>Phông chữ khác lúc xem trước</td><td>Mạng chặn Google Fonts</td><td>Trang vẫn dùng được với phông dự phòng, không cần sửa</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Sửa portfolio sau này</h2>
+    <p>
+      Vào <a href="/tao/">trang tạo portfolio</a>, bấm "Mở bản nháp" và chọn file <code>ho-so.json</code>.
+      Sửa xong, tải ZIP mới, rồi tải đè <code>index.html</code> lên hosting hoặc kéo thả lại vào Netlify.
+    </p>
+  </article>
+  <!-- @include article-end -->
+  <!-- @include footer -->
+  <script type="module" src="/src/page.js"></script>
+</body>
+</html>

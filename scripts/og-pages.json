@@ -1,0 +1,8 @@
+[
+  { "file": "default.jpg", "mode": "default", "kicker": "", "title": "" },
+  { "file": "portfolio-can-nhung-gi.jpg", "mode": "article", "kicker": "Hướng dẫn", "title": "Portfolio cá nhân cần có những gì?" },
+  { "file": "viet-gioi-thieu-ban-than.jpg", "mode": "article", "kicker": "10 mẫu theo ngành", "title": "Cách viết phần giới thiệu bản thân" },
+  { "file": "portfolio-cho-sinh-vien.jpg", "mode": "article", "kicker": "Cho sinh viên", "title": "Làm portfolio khi chưa có kinh nghiệm" },
+  { "file": "portfolio-lap-trinh-vien.jpg", "mode": "article", "kicker": "Lập trình viên", "title": "Portfolio cho lập trình viên: nên đưa gì vào" },
+  { "file": "dua-portfolio-len-mang.jpg", "mode": "article", "kicker": "Từng bước", "title": "Đưa portfolio lên mạng, miễn phí hoặc tên miền riêng" }
+]

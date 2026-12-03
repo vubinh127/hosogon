@@ -1,0 +1,13 @@
+{
+  "name": "Hồ sơ gọn – Tạo portfolio miễn phí",
+  "short_name": "Hồ sơ gọn",
+  "lang": "vi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#2b54e8",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

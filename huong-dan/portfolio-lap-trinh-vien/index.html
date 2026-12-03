@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio cho lập trình viên: nên đưa gì, viết thế nào | Hồ sơ gọn</title>
+  <meta name="description" content="Hướng dẫn làm portfolio cho lập trình viên: chọn dự án, viết mô tả kỹ thuật, chuẩn bị GitHub và README, những thứ nhà tuyển dụng kỹ thuật thật sự xem.">
+  <link rel="canonical" href="%VITE_SITE_URL%/huong-dan/portfolio-lap-trinh-vien/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="x-og-image" content="/og/portfolio-lap-trinh-vien.jpg">
+  <meta name="x-og-type" content="article">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Portfolio cho lập trình viên: nên đưa gì, viết thế nào",
+        "description": "Chọn dự án, viết mô tả kỹ thuật, chuẩn bị GitHub và README cho portfolio lập trình viên.",
+        "image": "%VITE_SITE_URL%/og/portfolio-lap-trinh-vien.jpg",
+        "inLanguage": "vi",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "author": { "@type": "Organization", "name": "Hồ sơ gọn", "url": "%VITE_SITE_URL%/" },
+        "publisher": { "@type": "Organization", "name": "Hồ sơ gọn", "logo": { "@type": "ImageObject", "url": "%VITE_SITE_URL%/icon-512.png" } },
+        "mainEntityOfPage": "%VITE_SITE_URL%/huong-dan/portfolio-lap-trinh-vien/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "%VITE_SITE_URL%/" },
+          { "@type": "ListItem", "position": 2, "name": "Hướng dẫn", "item": "%VITE_SITE_URL%/huong-dan/" },
+          { "@type": "ListItem", "position": 3, "name": "Portfolio lập trình viên" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- @include header -->
+  <main id="noi-dung">
+  <article class="container narrow article">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / <a href="/huong-dan/">Hướng dẫn</a> / Portfolio lập trình viên</nav>
+    <h1>Portfolio cho lập trình viên: nên đưa gì vào</h1>
+    <p class="intro">
+      Với lập trình viên, portfolio không cần đẹp lộng lẫy. Người xem là HR lọc hồ sơ và kỹ sư phỏng vấn.
+      HR cần hiểu bạn làm gì trong 30 giây, kỹ sư cần thấy code và cách bạn ra quyết định.
+      Portfolio tốt phục vụ được cả hai.
+    </p>
+    <div class="meta"><span>Cập nhật 03/12/2026</span><span>9 phút đọc</span></div>
+    <div data-toc></div>
+
+    <h2>Ai đọc portfolio của bạn</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Người đọc</th><th>Họ xem gì</th><th>Bạn cần có</th></tr></thead>
+        <tbody>
+          <tr><td>HR, recruiter</td><td>Vị trí, số năm, công nghệ chính</td><td>Dòng giới thiệu rõ, danh sách kỹ năng gọn</td></tr>
+          <tr><td>Kỹ sư phỏng vấn</td><td>Code, kiến trúc, cách giải quyết vấn đề</td><td>Link GitHub, README tốt, mô tả kỹ thuật</td></tr>
+          <tr><td>Khách hàng freelance</td><td>Sản phẩm chạy thật, kết quả kinh doanh</td><td>Link demo, ảnh chụp, con số</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Chọn dự án</h2>
+    <p>3 đến 5 dự án là đủ. Ưu tiên theo thứ tự:</p>
+    <ol>
+      <li><strong>Sản phẩm đang chạy có người dùng thật</strong>, kể cả nhỏ.</li>
+      <li><strong>Dự án có vấn đề kỹ thuật thú vị</strong>: hiệu năng, đồng bộ dữ liệu, xử lý thanh toán.</li>
+      <li><strong>Đóng góp mã nguồn mở</strong>, dù chỉ là sửa lỗi hay viết tài liệu.</li>
+      <li><strong>Dự án cá nhân đầy đủ</strong>: có test, có deploy, có README.</li>
+    </ol>
+    <div class="warn-box">
+      <strong>Tránh dự án "theo tutorial"</strong>
+      <p>Todo app, clone Netflix làm theo video... Nhà tuyển dụng đã thấy hàng trăm bản giống hệt. Nếu vẫn muốn đưa vào, hãy thêm một tính năng khác biệt và viết rõ phần đó là của bạn.</p>
+    </div>
+
+    <h2>Viết mô tả dự án kiểu kỹ thuật</h2>
+    <p>Ngoài công thức bối cảnh, việc làm, kết quả, lập trình viên nên thêm:</p>
+    <ul class="checklist">
+      <li><strong>Công nghệ:</strong> chỉ những thứ chính, không cần liệt kê mọi thư viện.</li>
+      <li><strong>Một quyết định kỹ thuật:</strong> bạn chọn A thay vì B, vì sao.</li>
+      <li><strong>Một vấn đề khó:</strong> lỗi, giới hạn hiệu năng, và cách bạn xử lý.</li>
+      <li><strong>Kết quả đo được:</strong> thời gian phản hồi, số người dùng, độ phủ test.</li>
+    </ul>
+    <div class="example"><span class="label">Ví dụ</span><p><strong>Hệ thống đặt bàn cho chuỗi 6 nhà hàng (Node.js, PostgreSQL, Redis).</strong> Mình làm backend một mình trong 3 tháng. Dùng khoá theo bàn trên Redis để tránh hai người đặt trùng giờ, thay vì khoá cả bảng như bản cũ. Hệ thống xử lý khoảng 2.000 lượt đặt mỗi tuần, chưa có lượt đặt trùng nào kể từ khi chạy.</p></div>
+
+    <h2>Chuẩn bị GitHub</h2>
+    <p>Kỹ sư phỏng vấn gần như chắc chắn sẽ mở GitHub của bạn. Trước khi gửi link:</p>
+    <ul class="checklist">
+      <li>Ghim (pin) 4 đến 6 repo tốt nhất lên trang cá nhân.</li>
+      <li>Xoá hoặc chuyển sang riêng tư các repo bỏ dở, repo bài tập.</li>
+      <li>Kiểm tra không có mật khẩu, khoá API trong lịch sử commit.</li>
+      <li>Viết profile README ngắn: bạn là ai, đang làm gì, liên hệ ở đâu.</li>
+    </ul>
+
+    <h2>README cho từng dự án</h2>
+    <p>README là "trang bìa" của dự án. Một README tốt có:</p>
+    <ol class="step-list">
+      <li><strong>Một câu mô tả</strong>Dự án làm gì, cho ai.</li>
+      <li><strong>Ảnh chụp hoặc GIF</strong>Để người xem hiểu ngay mà không cần chạy thử.</li>
+      <li><strong>Link demo</strong>Nếu có. Netlify, Vercel, Render đều có gói miễn phí.</li>
+      <li><strong>Cách chạy</strong>Các lệnh cài đặt và chạy, chép ra là chạy được.</li>
+      <li><strong>Kiến trúc và quyết định</strong>Vài dòng về cấu trúc và lý do chọn công nghệ.</li>
+    </ol>
+
+    <h2>Có nên tự code portfolio?</h2>
+    <p>
+      Nếu bạn làm frontend, một portfolio tự code chính là một dự án mẫu. Nhưng đừng để nó thành lý do trì hoãn:
+      nhiều người mất cả tháng chỉnh hiệu ứng mà chưa viết xong mô tả dự án nào.
+    </p>
+    <p>
+      Cách nhanh hơn: dùng <a href="/tao/">trang tạo portfolio</a> để có bản hoàn chỉnh trong buổi tối,
+      gửi đi ngay. File tải về là HTML và CSS thuần, sau này bạn sửa lại hay viết lại bằng framework nào cũng được.
+    </p>
+
+    <h2>Kỹ năng: liệt kê thế nào</h2>
+    <p>Chia nhóm cho dễ đọc, và chỉ ghi những thứ bạn sẵn sàng trả lời phỏng vấn:</p>
+    <div class="example"><p><strong>Ngôn ngữ:</strong> TypeScript, Python, SQL<br><strong>Frontend:</strong> React, Next.js, Tailwind<br><strong>Backend:</strong> Node.js, NestJS, PostgreSQL, Redis<br><strong>Hạ tầng:</strong> Docker, GitHub Actions, AWS (EC2, S3)</p></div>
+    <p>Trong trang tạo portfolio, bạn có thể gõ kỹ năng cách nhau bằng dấu phẩy. Mẫu "Nổi bật" hiển thị chúng thành một dòng gọn.</p>
+
+    <h2>Danh sách kiểm tra</h2>
+    <ul class="checklist">
+      <li>Dòng đầu nêu rõ vị trí và công nghệ chính.</li>
+      <li>Mỗi dự án có link repo hoặc demo, và link đều mở được.</li>
+      <li>Repo ghim có README đầy đủ.</li>
+      <li>Không lộ thông tin bí mật trong code.</li>
+      <li>Kỹ năng liệt kê khớp với dự án.</li>
+      <li>Đã xem portfolio trên điện thoại.</li>
+    </ul>
+  </article>
+  <!-- @include article-end -->
+  <!-- @include footer -->
+  <script type="module" src="/src/page.js"></script>
+</body>
+</html>

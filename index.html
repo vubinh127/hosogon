@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tạo portfolio online miễn phí, không cần code | Hồ sơ gọn</title>
+  <meta name="description" content="Tự làm trang portfolio cá nhân trong 15 phút: điền thông tin, chọn mẫu, xem trước ngay và tải về trang web hoàn chỉnh. Miễn phí, không cần đăng ký.">
+  <link rel="canonical" href="%VITE_SITE_URL%/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "%VITE_SITE_URL%/#website",
+        "name": "Hồ sơ gọn",
+        "url": "%VITE_SITE_URL%/",
+        "inLanguage": "vi"
+      },
+      {
+        "@type": "Organization",
+        "@id": "%VITE_SITE_URL%/#org",
+        "name": "Hồ sơ gọn",
+        "url": "%VITE_SITE_URL%/",
+        "logo": "%VITE_SITE_URL%/icon-512.png"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Hồ sơ gọn – Trình tạo portfolio",
+        "url": "%VITE_SITE_URL%/tao/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Mọi trình duyệt",
+        "inLanguage": "vi",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" },
+        "publisher": { "@id": "%VITE_SITE_URL%/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Tạo portfolio ở Hồ sơ gọn có mất phí không?", "acceptedAnswer": { "@type": "Answer", "text": "Không. Tạo, xem trước và tải về đều miễn phí. Chi phí duy nhất là nếu bạn muốn dùng tên miền riêng." } },
+          { "@type": "Question", "name": "Thông tin tôi nhập được lưu ở đâu?", "acceptedAnswer": { "@type": "Answer", "text": "Chỉ trong trình duyệt trên máy bạn. Trang không gửi nội dung bạn nhập lên máy chủ nào." } },
+          { "@type": "Question", "name": "Sau này muốn sửa portfolio thì làm thế nào?", "acceptedAnswer": { "@type": "Answer", "text": "Mở lại trang tạo trên cùng trình duyệt, nội dung vẫn còn. Hoặc mở file ho-so.json có sẵn trong file ZIP đã tải về." } },
+          { "@type": "Question", "name": "Làm sao để có địa chỉ kiểu tenban.com?", "acceptedAnswer": { "@type": "Answer", "text": "Mua tên miền và một gói hosting nhỏ, rồi tải các file portfolio lên. Cũng có thể đưa lên Netlify miễn phí trước." } },
+          { "@type": "Question", "name": "Portfolio có xem tốt trên điện thoại không?", "acceptedAnswer": { "@type": "Answer", "text": "Có. Cả ba mẫu đều tự co giãn theo màn hình điện thoại, máy tính bảng và máy tính." } },
+          { "@type": "Question", "name": "Tôi có được sửa code của trang không?", "acceptedAnswer": { "@type": "Answer", "text": "Được. File tải về là HTML và CSS thuần, mở bằng bất kỳ trình soạn thảo nào để chỉnh." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- @include header -->
+
+  <main id="noi-dung">
+    <div class="hero-wrap">
+      <div class="container">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow"><i></i>Miễn phí, không cần đăng ký</span>
+            <h1>Trang portfolio cá nhân <span class="mark">trong 15 phút</span>, không cần biết code</h1>
+            <p class="lead">
+              Điền những gì bạn đã làm, chọn một mẫu, xem trước ngay khi gõ.
+              Xong thì tải về một trang web hoàn chỉnh để gửi nhà tuyển dụng hoặc khách hàng.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-lg" href="/tao/">Bắt đầu tạo portfolio <span class="arrow">→</span></a>
+              <a class="btn-ghost btn-lg" href="#mau">Xem các mẫu</a>
+            </div>
+            <p class="small">
+              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l3 3 6-6.6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Không cần tài khoản</span>
+              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l3 3 6-6.6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Dữ liệu chỉ nằm trên máy bạn</span>
+              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l3 3 6-6.6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Đẹp trên điện thoại</span>
+            </p>
+          </div>
+
+          <div class="stage">
+            <div class="stage-glow" aria-hidden="true"></div>
+            <div class="chip chip-1" aria-hidden="true"><span class="dot"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4.5 4 1.5 7l3 3M9.5 4l3 3-3 3" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Không cần code</div>
+            <div class="chip chip-2" aria-hidden="true"><span class="dot"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 2v7M4 6.5 7 9.5l3-3M2.5 12h9" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Tải về file .zip</div>
+            <div class="chip chip-3" aria-hidden="true"><span class="dot"><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M5 7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>0đ</div>
+            <div class="browser">
+              <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">tranthuha.com</span></div>
+              <div class="screens">
+                <div class="shot on" data-template="hai-cot" data-accent="#2b54e8" data-label="Mẫu Hai cột"></div>
+                <div class="shot" data-template="noi-bat" data-accent="#7a4b8c" data-label="Mẫu Nổi bật"></div>
+                <div class="shot" data-template="toi-gian" data-accent="#b4532a" data-label="Mẫu Tối giản"></div>
+              </div>
+            </div>
+            <div class="stage-tabs" aria-label="Chọn mẫu để xem">
+              <button type="button" aria-pressed="true">Hai cột</button>
+              <button type="button" aria-pressed="false">Nổi bật</button>
+              <button type="button" aria-pressed="false">Tối giản</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="cach-lam">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Cách làm</span>
+          <h2 id="cach-lam">Ba bước, không cần cài đặt gì</h2>
+          <p>Mọi thứ chạy ngay trong trình duyệt, trên cả máy tính lẫn điện thoại.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal" style="--d:0">
+            <span class="n">1</span>
+            <h3>Điền thông tin</h3>
+            <p>Kinh nghiệm, dự án, kỹ năng, cách liên hệ. Mục nào bỏ trống thì trang tự ẩn đi, không để lại khoảng trắng.</p>
+          </div>
+          <div class="step reveal" style="--d:1">
+            <span class="n">2</span>
+            <h3>Chọn mẫu và màu</h3>
+            <p>Ba kiểu bố cục, năm màu nhấn. Đổi qua lại thoải mái, nội dung giữ nguyên, xem trước cập nhật ngay.</p>
+          </div>
+          <div class="step reveal" style="--d:2">
+            <span class="n">3</span>
+            <h3>Tải về, đưa lên mạng</h3>
+            <p>Nhận file ZIP chứa trang web hoàn chỉnh. Đưa lên Netlify miễn phí hoặc tên miền riêng là có link để gửi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mau" aria-labelledby="ba-mau" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Mẫu giao diện</span>
+          <h2 id="ba-mau">Chọn một kiểu hợp với nghề của bạn</h2>
+          <p>Ảnh dưới đây dùng dữ liệu mẫu. Khi bạn điền, nội dung sẽ là của bạn.</p>
+        </div>
+        <div class="tpl-cards">
+          <a class="tpl-card reveal" style="--d:0" href="/tao/?mau=toi-gian">
+            <div class="thumb" data-template="toi-gian" data-accent="#b4532a" data-label="Mẫu Tối giản"></div>
+            <div class="meta">
+              <strong>Tối giản</strong>
+              <p>Một cột, chữ rõ. Hợp người làm nội dung, giáo viên, nhân viên văn phòng.</p>
+              <span class="go">Dùng mẫu này <span class="arrow">→</span></span>
+            </div>
+          </a>
+          <a class="tpl-card reveal" style="--d:1" href="/tao/?mau=hai-cot">
+            <div class="thumb" data-template="hai-cot" data-accent="#2b54e8" data-label="Mẫu Hai cột"></div>
+            <div class="meta">
+              <strong>Hai cột</strong>
+              <p>Liên hệ và kỹ năng ở cột trái. Đọc giống một bản CV online.</p>
+              <span class="go">Dùng mẫu này <span class="arrow">→</span></span>
+            </div>
+          </a>
+          <a class="tpl-card reveal" style="--d:2" href="/tao/?mau=noi-bat">
+            <div class="thumb" data-template="noi-bat" data-accent="#7a4b8c" data-label="Mẫu Nổi bật"></div>
+            <div class="meta">
+              <strong>Nổi bật</strong>
+              <p>Tên cỡ lớn, dự án lên đầu. Hợp designer và lập trình viên.</p>
+              <span class="go">Dùng mẫu này <span class="arrow">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="vi-sao" style="padding-top:0">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Vì sao dùng Hồ sơ gọn</span>
+          <h2 id="vi-sao">Đơn giản, riêng tư, là của bạn</h2>
+        </div>
+        <div class="features">
+          <div class="feature reveal" style="--d:0">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+            <h3>Miễn phí hoàn toàn</h3>
+            <p>Không giới hạn số lần tạo, không có gói trả phí, không đóng dấu.</p>
+          </div>
+          <div class="feature reveal" style="--d:1">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Riêng tư</h3>
+            <p>Thông tin chỉ nằm trong trình duyệt của bạn, không gửi lên máy chủ.</p>
+          </div>
+          <div class="feature reveal" style="--d:2">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>Đẹp trên điện thoại</h3>
+            <p>Nhà tuyển dụng thường mở link trên điện thoại. Cả ba mẫu đều co giãn tốt.</p>
+          </div>
+          <div class="feature reveal" style="--d:3">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+            <h3>Code là của bạn</h3>
+            <p>HTML và CSS thuần, không phụ thuộc nền tảng nào. Muốn sửa gì cũng được.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cv" style="padding-top:0">
+      <div class="container split">
+        <div class="reveal">
+          <span class="kicker">CV hay portfolio?</span>
+          <h2 id="cv">Tại sao không chỉ gửi CV?</h2>
+          <p>
+            CV thường bị đọc lướt trong vài chục giây. Một trang portfolio cho người xem thấy việc bạn đã làm:
+            link sản phẩm, hình ảnh, mô tả dự án. Nó cũng là thứ hiện ra khi ai đó tìm tên bạn trên Google.
+          </p>
+          <p>
+            Chưa biết viết gì? Bài <a href="/huong-dan/portfolio-can-nhung-gi/">Portfolio cần có những gì</a>
+            gợi ý cho từng phần, còn <a href="/huong-dan/portfolio-cho-sinh-vien/">bài cho sinh viên</a>
+            dành cho người chưa có nhiều kinh nghiệm.
+          </p>
+        </div>
+        <div class="compare reveal" style="--d:1">
+          <div class="compare-row">
+            <div class="compare-col cv">
+              <h3>Chỉ có CV (PDF)</h3>
+              <ul>
+                <li>Một trang, ít chỗ cho dự án</li>
+                <li>Khó xem trên điện thoại</li>
+                <li>Không có link sản phẩm</li>
+                <li>Không ai tìm thấy trên Google</li>
+              </ul>
+            </div>
+            <div class="compare-col pf">
+              <h3>Có thêm portfolio</h3>
+              <ul>
+                <li>Dự án có mô tả, kết quả, link</li>
+                <li>Mở đẹp trên mọi màn hình</li>
+                <li>Gửi một đường link là đủ</li>
+                <li>Hiện ra khi tìm tên bạn</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="huong-dan" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Hướng dẫn</span>
+          <h2 id="huong-dan">Làm portfolio tốt hơn</h2>
+          <p>Những bài viết ngắn, đi thẳng vào việc cần làm.</p>
+        </div>
+        <!-- @include guides -->
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hoi-dap" style="padding-top:0">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Hỏi đáp</span>
+          <h2 id="hoi-dap">Câu hỏi thường gặp</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details open>
+            <summary>Có mất phí không?</summary>
+            <p>Không. Tạo, xem trước và tải về đều miễn phí. Chi phí duy nhất là nếu bạn muốn dùng tên miền riêng.</p>
+          </details>
+          <details>
+            <summary>Thông tin của tôi được lưu ở đâu?</summary>
+            <p>Chỉ trong trình duyệt trên máy bạn. Trang không gửi nội dung bạn nhập lên máy chủ nào. Muốn sửa trên máy khác, bấm "Lưu bản nháp" để tải file về, rồi mở lại ở máy kia.</p>
+          </details>
+          <details>
+            <summary>Sau này muốn sửa thì sao?</summary>
+            <p>Mở lại trang tạo trên cùng trình duyệt, nội dung vẫn còn. Hoặc dùng file <code>ho-so.json</code> có sẵn trong file ZIP.</p>
+          </details>
+          <details>
+            <summary>Làm sao để có địa chỉ kiểu tenban.com?</summary>
+            <p>Mua tên miền và một gói hosting nhỏ, rồi tải file lên. Cũng có thể đưa lên Netlify miễn phí trước. Xem <a href="/huong-dan/dua-portfolio-len-mang/">hướng dẫn từng bước</a>.</p>
+          </details>
+          <details>
+            <summary>Portfolio có xem tốt trên điện thoại không?</summary>
+            <p>Có. Cả ba mẫu đều tự co giãn theo màn hình. Trong trang tạo có nút "Điện thoại" để bạn xem trước.</p>
+          </details>
+          <details>
+            <summary>Tôi có được sửa code của trang không?</summary>
+            <p>Được. File tải về là HTML và CSS thuần, mở bằng bất kỳ trình soạn thảo nào để chỉnh.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- @include cta-band -->
+  </main>
+
+  <!-- @include footer -->
+  <script type="module" src="/src/landing.js"></script>
+</body>
+</html>
